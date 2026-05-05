@@ -1,0 +1,2 @@
+The goal was to build a lightweight, low-cost, open-source and scalable GIS system that moves beyond visualization and functions as a practical decision-support tool for Waste Warriors Society, working in data constrained, complex mountainous terrains.
+The tool enables dynamic village-selection, nearest facility analysis (PWMUs, MRFs, waste banks, offices), and network-based routing with distance and travel time outputs - translating spatial data into operational insights.
